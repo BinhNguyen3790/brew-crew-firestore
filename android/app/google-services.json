@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "616359882546",
+    "project_id": "ninja-brew-flutter",
+    "storage_bucket": "ninja-brew-flutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616359882546:android:689a20cc1f0e933443b12b",
+        "android_client_info": {
+          "package_name": "com.example.brew_crew_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuwVjUKWSq3JmatH0yq4es20Gbc9AFJas"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
